@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="uk">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Контроль вивчення іноземних слів</title>
+    <link rel="stylesheet" href="style.css">
+    <script src="https://code.jquery.com/jquery-3.7.1.min.js"></script>
+</head>
+<body>
+    <div id="app">
+        <h1>Вивчення іноземних слів</h1>
+        <div id="progress">
+            <span id="step">1 / 10</span>
+        </div>
+
+        <div class="card" id="word"></div>
+
+        <input type="text" id="translation" placeholder="Введіть переклад">
+        <button id="checkBtn">Перевірити</button>
+
+        <div id="feedback"></div>
+
+        <div class="stats">
+            ✅ Правильних: <span id="correct">0</span> |
+            ❌ Неправильних: <span id="wrong">0</span>
+        </div>
+    </div>
+
+    <div id="resultModal" class="modal">
+        <div class="modal-content">
+            <h2>Результат</h2>
+            <div id="modal-text"></div>
+            <button id="restartBtn">Почати спочатку</button>
+        </div>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
